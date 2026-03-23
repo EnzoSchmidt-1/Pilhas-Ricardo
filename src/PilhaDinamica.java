@@ -7,7 +7,12 @@ public class PilhaDinamica{
         this.inicio = null;
     }
 
-
+    /**
+     * Metodo que adiciona um objeto ao topo da lista,
+     * praticamente identico ao implementado na listaDinamica 
+     * @param elemento O elemento que sera adicionado à pilha
+     * @return true se a operação foi um sucesso
+     */
     public boolean adicionarPilha(String elemento) {
         No novo = new No(elemento);
 
@@ -25,6 +30,10 @@ public class PilhaDinamica{
         return true;
     }
     
+    /**
+     * Exibe todos os elementos contidos dentro da pilha,
+     * tambem é muito parecido com o da listaDinamica
+     */
     public void exibirElementos() {
         No atual = inicio;
         int i = 0;
@@ -42,6 +51,10 @@ public class PilhaDinamica{
         }
     }
 
+    /**
+     * Função mais alterada da pilha, Remove o objeto contido no topo da pilha
+     * @return true se a operação foi um sucesso, false se houve um problema
+     */
     public boolean removerPilha() {
         No atual = inicio;
         No anterior = null;
